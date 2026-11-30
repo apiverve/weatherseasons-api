@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/weatherseasons",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Weather Seasons calculates astronomical solstice and equinox dates for any target year. It provides exact timestamps and reference timezones for the March and September equinoxes and the June and December solstices.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
