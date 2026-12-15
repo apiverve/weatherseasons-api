@@ -1,6 +1,6 @@
 name: apiverve_weatherseasons
 description: "Weather Seasons calculates astronomical solstice and equinox dates for any target year. It provides exact timestamps and reference timezones for the March and September equinoxes and the June and December solstices."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/weatherseasons?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/weatherseasons-api/tree/main/dart
 
