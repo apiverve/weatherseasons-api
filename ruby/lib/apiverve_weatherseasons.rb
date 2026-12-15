@@ -4,6 +4,6 @@ require_relative "apiverve_weatherseasons/client"
 
 module APIVerve
   module Weatherseasons
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
